@@ -30,4 +30,4 @@ Alexei Tsygvintsev, “On some exceptional cases in the integrability of the thr
 
 ## Method
 
-This is a narrowly scoped source-check, not a literature search or a sweeping claim. I used Gemini 4 Neon (Science version, with access to the paper collection) to locate the relevant statements in the arXiv text and then rewrote and checked the algebra above myself. The proof is intended to be read independently of the software.
+This is a narrowly scoped source-check, not a literature search or a sweeping claim. I used Gemini 4 Neon (Science version of Antigravity) to locate the relevant statements in the arXiv text and then rewrote and checked the algebra above myself. The proof is intended to be read independently of the software.
